@@ -1,6 +1,6 @@
 import { useNavigate, useParams } from "react-router";
 import { useEffect, useState } from "react";
-import { Container } from "./Home.jsx";
+import { Container } from "./Home.tsx";
 import styled from "styled-components";
 
 const BackBtn = styled.button`
@@ -12,7 +12,7 @@ const BackBtn = styled.button`
     font-size: 16px;
     cursor: pointer;
     padding: 0;
-    
+
     &:hover {
         text-decoration: underline;
     }
